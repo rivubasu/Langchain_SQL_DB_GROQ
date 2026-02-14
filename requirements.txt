@@ -1,0 +1,5 @@
+langchain
+langchain-community
+langchain-groq
+SQLAlchemy
+mysql-connector-python
